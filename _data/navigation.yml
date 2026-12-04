@@ -2,11 +2,5 @@ header:
   - titles:
       en:       Resume
     url:        /Resume.pdf
-  - titles:
-      en:       CV
-    url:        /CV.pdf
-  - titles:
-      en:       Other
-    url:        /other.html
 
 
